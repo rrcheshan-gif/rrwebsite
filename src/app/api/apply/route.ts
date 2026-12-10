@@ -96,6 +96,7 @@ CV Attached: ${file ? file.name : 'None'}
       message: summaryText,
       html: careerHtml,
       attachments,
+      extraTo: process.env.CAREER_TO || 'rrchrdepartment01@gmail.com',
     });
 
     return NextResponse.json(

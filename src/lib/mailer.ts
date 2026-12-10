@@ -7,6 +7,7 @@ export interface EmailPayload {
   subject: string;
   message: string;
   html?: string;
+  extraTo?: string; // additional recipients (comma separated) on top of SMTP_TO
   attachments?: Array<{
     filename: string;
     content: Buffer | string;
@@ -19,7 +20,8 @@ export async function sendNotificationEmail(payload: EmailPayload): Promise<{ su
   const port = Number(process.env.SMTP_PORT) || 587;
   const user = process.env.SMTP_USER || 'sysadmin@rrconstruction.lk';
   const pass = process.env.SMTP_PASS || '';
-  const to = process.env.SMTP_TO || 'heshan@rrconstruction.lk, general@rrconstruction.lk';
+  const baseTo = process.env.SMTP_TO || 'heshan@rrconstruction.lk, general@rrconstruction.lk';
+  const to = payload.extraTo ? `${baseTo}, ${payload.extraTo}` : baseTo;
 
   const defaultHtml = `
     <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: #333; max-width: 650px; margin: 0 auto; background-color: #ffffff; padding: 0; border: 1px solid #e0e0e0; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.05);">
