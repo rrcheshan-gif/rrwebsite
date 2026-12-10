@@ -38,10 +38,8 @@ export const NEWS_DATA: NewsItem[] = [
       <h3>A Shared Vision for Excellence</h3>
       <p>We welcome the opportunity to work alongside clients, engineers, technical professionals, skilled workers, suppliers, and industry partners who share our passion for progress and excellence. Together, we aspire to deliver sustainable solutions, create lasting value, and contribute to infrastructure that serves generations to come. At RR Construction, we are not simply building structures. We are helping shape the foundations of tomorrow.</p>
 
-      <h3>???????? ??????? ?????? ?? ?????? ??????? ??????</h3>
-      <p>???? ??????? ??? ??????</p>
       <div style="margin: 30px 0; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-        <img src="/images/news/expressway-projects-si.jpg" alt="???.???. ?????????????? - ???????? ??????? ?????? ?? ?????? ??????? ??????" style="width: 100%; height: auto; display: block;" />
+        <img src="/images/news/expressway-projects-si.jpg" alt="RR Construction - Ruwanpura Expressway and Central Expressway (Sinhala)" style="width: 100%; height: auto; display: block;" />
       </div>
 
       <p><strong>Passion for Engineering Excellence.</strong></p>
