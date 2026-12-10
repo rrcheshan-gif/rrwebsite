@@ -13,6 +13,41 @@ export interface NewsItem {
 
 export const NEWS_DATA: NewsItem[] = [
   {
+    id: 1796877600000,
+    slug: 'ruwanpura-expressway-central-expressway-new-projects',
+    tag: 'New Projects',
+    title: 'RR Construction Welcomes Two New Projects: Ruwanpura Expressway and Central Expressway',
+    desc: 'RR Construction (Pvt) Ltd is proud to join Sri Lanka\'s expressway development with two new projects, the Ruwanpura Expressway and the Central Expressway.',
+    date: 'December 10, 2026',
+    img: '/images/news/expressway-projects-en.jpg',
+    crop: 'center',
+    featured: true,
+    content: `
+      <p><strong>RR Construction (Pvt) Ltd</strong> is proud to announce two new projects: the <strong>Ruwanpura Expressway</strong> and the <strong>Central Expressway</strong>. These projects mark an important new chapter in our continued contribution to Sri Lanka's national infrastructure.</p>
+
+      <div style="margin: 30px 0; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+        <img src="/images/news/expressway-projects-en.jpg" alt="RR Construction - Ruwanpura Expressway and Central Expressway" style="width: 100%; height: auto; display: block;" />
+      </div>
+
+      <h3>A Legacy Built on Experience</h3>
+      <p>Since 1995, RR Construction (Pvt) Ltd has been committed to contributing to the development of Sri Lanka through quality accepted construction and engineering solutions. As a proudly 100% Sri Lankan-owned company, we value the trust placed in us by our clients, partners, and communities. Over the years, our journey has been shaped by dedication, perseverance, technical knowledge, and an unwavering commitment to delivering projects that stand the test of time.</p>
+
+      <h3>Beyond Construction, Towards Progress</h3>
+      <p>We believe that every infrastructure project represents more than a physical structure. It creates opportunities, connects communities, strengthens industries, and supports the progress of a nation. From roads and bridges to complex civil engineering and infrastructure developments, our work reflects our belief that responsible construction plays a vital role in shaping a better future. Through experience, innovation, and the collective strength of our people and clients, we continue to transform challenges into meaningful achievements.</p>
+
+      <h3>A Shared Vision for Excellence</h3>
+      <p>We welcome the opportunity to work alongside clients, engineers, technical professionals, skilled workers, suppliers, and industry partners who share our passion for progress and excellence. Together, we aspire to deliver sustainable solutions, create lasting value, and contribute to infrastructure that serves generations to come. At RR Construction, we are not simply building structures. We are helping shape the foundations of tomorrow.</p>
+
+      <h3>???????? ??????? ?????? ?? ?????? ??????? ??????</h3>
+      <p>???? ??????? ??? ??????</p>
+      <div style="margin: 30px 0; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+        <img src="/images/news/expressway-projects-si.jpg" alt="???.???. ?????????????? - ???????? ??????? ?????? ?? ?????? ??????? ??????" style="width: 100%; height: auto; display: block;" />
+      </div>
+
+      <p><strong>Passion for Engineering Excellence.</strong></p>
+    `
+  },
+  {
     id: 1790924318400,
     slug: 'historic-return-podi-manike-peradeniya',
     tag: 'Railway Infrastructure',
@@ -21,7 +56,6 @@ export const NEWS_DATA: NewsItem[] = [
     date: 'October 2, 2026',
     img: '/images/news/podi-manike.jpg',
     crop: 'center',
-    featured: true,
     content: `
               <p>The iconic <strong>"Podi Manike"</strong> train has triumphantly returned to the Peradeniya Railway Station after a hiatus of 10 months, marking a significant milestone in Sri Lanka's railway infrastructure rehabilitation, spearheaded by <strong>RR Construction</strong>.</p>
         
