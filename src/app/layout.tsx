@@ -2,16 +2,12 @@ import type { Metadata, Viewport } from "next";
 import { Outfit } from "next/font/google";
 import "./globals.css";
 
+// Single Outfit instance (loading the same Google font twice makes Turbopack builds flaky).
+// --font-body is aliased to the same font in globals.css.
 const outfitHeading = Outfit({
   variable: "--font-heading",
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
-});
-
-const outfitBody = Outfit({
-  variable: "--font-body",
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"],
+  weight: ["300", "400", "500", "600", "700", "800"],
 });
 
 export const metadata: Metadata = {
@@ -114,7 +110,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${outfitHeading.variable} ${outfitBody.variable}`}
+      className={`${outfitHeading.variable}`}
       suppressHydrationWarning
     >
       <head>
@@ -137,7 +133,7 @@ export default function RootLayout({
           `}
         </Script>
       </head>
-      <body className={`${outfitHeading.variable} ${outfitBody.variable} antialiased`} suppressHydrationWarning>
+      <body className={`${outfitHeading.variable} antialiased`} suppressHydrationWarning>
         <ThemeProvider>
             <ImageProtection />
           <PageTransition />

@@ -1,3 +1,4 @@
+html, body { --font-body: var(--font-heading); }
 /* Premium Design System for RR Construction Clone */
 :root {
   /* Colors */
