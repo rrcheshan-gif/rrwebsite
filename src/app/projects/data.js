@@ -1775,7 +1775,6 @@ const projectsData = [
       status: 'Completed',
       client: 'International Organization for Migration (IOM)',
       duration: '6 months',
-      value: 'Rs. 32,911,750.00',
       year: 2013
     },
     {
@@ -1898,7 +1897,6 @@ const projectsData = [
       client: "UNOPS – United Nations Office for Project Services",
       location: "Padiyathalawa Division, Ampara District, Sri Lanka",
       duration: "6 months",
-      value: "Rs. 43,107,790.00",
       year: 2010,
       heroImage: "/images/projects/Construction of Three Bridges – Rehabilitation of Bridge I,II,III (46m, 33m, 33m) of Padiyathalawa, Kolaman  Marawa, Padiyathalawa Division Ampara District/2.jpg",
       galleryImages: [
@@ -2033,7 +2031,6 @@ const projectsData = [
     client: 'Ceylon Fishery Harbours Corporation (CFHC) / UNOPS',
     location: 'Suduwella Anchorage, Matara, Sri Lanka',
     duration: '10 Months',
-    value: 'LKR 77 Million',
     year: 2013,
     images: [
       '/images/projects/project-100/1.jpg',
@@ -2055,7 +2052,6 @@ const projectsData = [
     status: 'Completed',
     client: 'Road Development Authority',
     duration: '05 Months',
-    value: 'LKR 110,358,649.54 (With variations: LKR 146M)',
     year: 2011,
     heroImage: '/images/projects/new-folder/tanamalvila-road/1.jpg',
     galleryImages: [
@@ -2070,7 +2066,6 @@ const projectsData = [
     status: 'Completed',
     client: 'Sri Lanka Ports Authority',
     duration: '18 Months',
-    value: 'LKR 216,288,022.85',
     year: 2012,
     heroImage: '/images/projects/new-folder/widening-of-hartal-bridge/background-image.jpg',
     galleryImages: [
