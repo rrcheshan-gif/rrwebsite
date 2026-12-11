@@ -1888,6 +1888,25 @@ const projectsData = [
         "/images/projects/new-folder/sellakatharagama-bridge/1.jpg"
       ]
     },
+    {
+      id: 'project-padiyathalawa-three-bridges',
+      mapQuery: "Padiyathalawa, Ampara District, Sri Lanka",
+      type: 'completed', category: "bridges",
+      title: "Construction of Three Bridges – Rehabilitation of Bridge I, II, III (46m, 33m, 33m) of Padiyathalawa, Kolaman / Marawa, Padiyathalawa Division, Ampara District",
+      description: `<p style="margin-bottom: 16px;">Contract included Rehabilitation of Three bridges at Padiyathalawa (Bridge I – 46m, Bridge II – 33m, and Bridge III – 33m) in Kolaman / Marawa, Padiyathalawa Division, Ampara District.</p><p>Work scope consisted of Steel deck preparation including girder fabrication, Concreting deck slabs, Construct Bypass Roads &amp; Approach Roads etc. This project was funded by UNOPS.</p>`,
+      status: "Completed",
+      client: "UNOPS – United Nations Office for Project Services",
+      location: "Padiyathalawa Division, Ampara District, Sri Lanka",
+      duration: "6 months",
+      value: "Rs. 43,107,790.00",
+      year: 2010,
+      heroImage: "/images/projects/Construction of Three Bridges – Rehabilitation of Bridge I,II,III (46m, 33m, 33m) of Padiyathalawa, Kolaman  Marawa, Padiyathalawa Division Ampara District/2.jpg",
+      galleryImages: [
+        "/images/projects/Construction of Three Bridges – Rehabilitation of Bridge I,II,III (46m, 33m, 33m) of Padiyathalawa, Kolaman  Marawa, Padiyathalawa Division Ampara District/1.jpg",
+        "/images/projects/Construction of Three Bridges – Rehabilitation of Bridge I,II,III (46m, 33m, 33m) of Padiyathalawa, Kolaman  Marawa, Padiyathalawa Division Ampara District/2.jpg",
+        "/images/projects/Construction of Three Bridges – Rehabilitation of Bridge I,II,III (46m, 33m, 33m) of Padiyathalawa, Kolaman  Marawa, Padiyathalawa Division Ampara District/3.jpg"
+      ]
+    },
 
 
   {

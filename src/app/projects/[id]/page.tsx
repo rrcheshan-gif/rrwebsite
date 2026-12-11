@@ -133,7 +133,7 @@ export default function ProjectDetail({ params }: { params: Promise<{ id: string
             >
               <TransformComponent wrapperStyle={{ width: "100%", height: "100%", display: "flex", alignItems: "center", justifyContent: "center" }}>
                 <img 
-                  src={lightboxImg.startsWith('/') ? lightboxImg : `/${lightboxImg}`} 
+                  src={encodeURI(lightboxImg.startsWith('/') ? lightboxImg : `/${lightboxImg}`)} 
                   alt="Fullscreen view" 
                   style={{ maxWidth: '90vw', maxHeight: '90vh', borderRadius: '8px', boxShadow: '0 10px 30px rgba(0,0,0,0.5)', objectFit: 'contain' }} 
                 />
@@ -164,7 +164,7 @@ export default function ProjectDetail({ params }: { params: Promise<{ id: string
         minHeight: isMobile ? '320px' : '350px',
         display: 'flex',
         alignItems: 'flex-end',
-        background: heroImg ? `linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.3) 100%), url('${heroImg.startsWith('/') ? heroImg : `/${heroImg}`}') center/cover` : 'linear-gradient(to bottom, rgba(15, 23, 42, 0.6) 0%, rgba(15, 23, 42, 0.95) 100%), url("/images/page-headers/blueprint-bg-hq.jpg") center/cover',
+        background: heroImg ? `linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.3) 100%), url('${encodeURI(heroImg.startsWith('/') ? heroImg : `/${heroImg}`)}') center/cover` : 'linear-gradient(to bottom, rgba(15, 23, 42, 0.6) 0%, rgba(15, 23, 42, 0.95) 100%), url("/images/page-headers/blueprint-bg-hq.jpg") center/cover',
         color: 'white',
         paddingTop: isMobile ? '100px' : '120px',
         paddingBottom: '35px'
@@ -217,7 +217,7 @@ export default function ProjectDetail({ params }: { params: Promise<{ id: string
                         onClick={() => setLightboxImg(img)}
                       >
                         <img className="img-polished img-hover-zoom" 
-                          src={img.startsWith('/') ? img : `/${img}`} 
+                          src={encodeURI(img.startsWith('/') ? img : `/${img}`)} 
                           alt={`${project.title} - Image ${idx + 1}`} 
                           style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', objectFit: 'cover', transition: 'transform 0.3s' }} 
                           onMouseOver={(e) => (e.currentTarget.style.transform = 'scale(1.05)')}
